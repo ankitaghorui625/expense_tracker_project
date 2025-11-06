@@ -1,0 +1,1 @@
+The Expense Tracker is a python-based project that helps users record, view and analyze their daily expenses. It allows you to add, view, update and delete expenses easily - helping you manage your budget and spending habits efficiently.
